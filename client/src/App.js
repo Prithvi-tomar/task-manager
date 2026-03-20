@@ -8,7 +8,7 @@ function App() {
   const [filter, setFilter] = useState("all");
   const [editingId, setEditingId] = useState(null);
 
-  const API = "http://localhost:5000";
+  const API = "https://task-manager-2pqk.onrender.com";
 
   const fetchTasks = async () => {
     const res = await axios.get(`${API}/tasks`);
